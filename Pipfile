@@ -4,7 +4,7 @@ verify_ssl = true
 name = "pypi"
 
 [packages]
-internetarchive = "==5.12.1"
+internetarchive = "==5.13.0"
 
 [dev-packages]
 pre-commit = "==4.7.0"
